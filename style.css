@@ -1070,6 +1070,26 @@ footer {
     margin-bottom: 0.3rem;
 }
 
+.timeline-item ul.risk-list {
+    columns: 2;
+    column-gap: 1.5rem;
+    margin: 0.3rem 0 0.4rem;
+    font-size: 0.9rem;
+}
+
+.timeline-item ul.risk-list li {
+    break-inside: avoid;
+    margin-bottom: 0.15rem;
+}
+
+@media (max-width: 600px) {
+    .timeline-item ul.risk-list { columns: 1; }
+}
+
+.timeline-item ul.risk-list li::before {
+    content: '-';
+}
+
 .timeline-item li::before {
     content: '>';
     position: absolute;
